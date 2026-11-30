@@ -5,25 +5,18 @@
 -->
 <robot name="A3U_t3d0_planning">
     <!--DISABLE COLLISIONS: By default it is assumed that any link of the robot could potentially come into collision with any other link in the robot. This tag disables collision checking between a specified pair of links. -->
-    <disable_collisions link1="head_pitch_Link" link2="head_yaw_Link" reason="Adjacent"/>
-    <disable_collisions link1="head_pitch_Link" link2="imu_in_torso_Link" reason="Never"/>
-    <disable_collisions link1="head_pitch_Link" link2="left_hip_pitch_Link" reason="Never"/>
-    <disable_collisions link1="head_pitch_Link" link2="left_hip_roll_Link" reason="Never"/>
-    <disable_collisions link1="head_pitch_Link" link2="left_hip_yaw_Link" reason="Never"/>
-    <disable_collisions link1="head_pitch_Link" link2="left_shoulder_pitch_Link" reason="Never"/>
-    <disable_collisions link1="head_pitch_Link" link2="left_shoulder_roll_Link" reason="Never"/>
-    <disable_collisions link1="head_pitch_Link" link2="left_shoulder_yaw_Link" reason="Never"/>
-    <disable_collisions link1="head_pitch_Link" link2="pelvis_link" reason="Never"/>
-    <disable_collisions link1="head_pitch_Link" link2="right_hip_pitch_Link" reason="Never"/>
-    <disable_collisions link1="head_pitch_Link" link2="right_hip_roll_Link" reason="Never"/>
-    <disable_collisions link1="head_pitch_Link" link2="right_hip_yaw_Link" reason="Never"/>
-    <disable_collisions link1="head_pitch_Link" link2="right_shoulder_pitch_Link" reason="Never"/>
-    <disable_collisions link1="head_pitch_Link" link2="right_shoulder_roll_Link" reason="Never"/>
-    <disable_collisions link1="head_pitch_Link" link2="right_shoulder_yaw_Link" reason="Never"/>
-    <disable_collisions link1="head_pitch_Link" link2="torso_Link" reason="Never"/>
-    <disable_collisions link1="head_pitch_Link" link2="torso_shell_Link" reason="Never"/>
-    <disable_collisions link1="head_pitch_Link" link2="waist_roll_Link" reason="Never"/>
-    <disable_collisions link1="head_pitch_Link" link2="waist_yaw_Link" reason="Never"/>
+    <disable_collisions link1="L_palm" link2="left_elbow_Link" reason="Never"/>
+    <disable_collisions link1="L_palm" link2="left_shoulder_yaw_Link" reason="Never"/>
+    <disable_collisions link1="L_palm" link2="left_wrist_pitch_Link" reason="Never"/>
+    <disable_collisions link1="L_palm" link2="left_wrist_roll_Link" reason="Never"/>
+    <disable_collisions link1="L_palm" link2="left_wrist_yaw_Link" reason="Adjacent"/>
+    <disable_collisions link1="L_palm" link2="right_elbow_Link" reason="Never"/>
+    <disable_collisions link1="R_palm" link2="left_elbow_Link" reason="Never"/>
+    <disable_collisions link1="R_palm" link2="right_elbow_Link" reason="Never"/>
+    <disable_collisions link1="R_palm" link2="right_shoulder_yaw_Link" reason="Never"/>
+    <disable_collisions link1="R_palm" link2="right_wrist_pitch_Link" reason="Never"/>
+    <disable_collisions link1="R_palm" link2="right_wrist_roll_Link" reason="Never"/>
+    <disable_collisions link1="R_palm" link2="right_wrist_yaw_Link" reason="Adjacent"/>
     <disable_collisions link1="head_yaw_Link" link2="imu_in_torso_Link" reason="Never"/>
     <disable_collisions link1="head_yaw_Link" link2="left_hip_pitch_Link" reason="Never"/>
     <disable_collisions link1="head_yaw_Link" link2="left_hip_roll_Link" reason="Never"/>
@@ -40,6 +33,7 @@
     <disable_collisions link1="head_yaw_Link" link2="right_shoulder_yaw_Link" reason="Never"/>
     <disable_collisions link1="head_yaw_Link" link2="torso_Link" reason="Adjacent"/>
     <disable_collisions link1="head_yaw_Link" link2="torso_shell_Link" reason="Never"/>
+    <disable_collisions link1="head_yaw_Link" link2="ultra_head_pitch_Link" reason="Adjacent"/>
     <disable_collisions link1="head_yaw_Link" link2="waist_roll_Link" reason="Never"/>
     <disable_collisions link1="head_yaw_Link" link2="waist_yaw_Link" reason="Never"/>
     <disable_collisions link1="imu_in_torso_Link" link2="left_elbow_Link" reason="Never"/>
@@ -57,6 +51,7 @@
     <disable_collisions link1="imu_in_torso_Link" link2="right_shoulder_yaw_Link" reason="Never"/>
     <disable_collisions link1="imu_in_torso_Link" link2="torso_Link" reason="Adjacent"/>
     <disable_collisions link1="imu_in_torso_Link" link2="torso_shell_Link" reason="Never"/>
+    <disable_collisions link1="imu_in_torso_Link" link2="ultra_head_pitch_Link" reason="Never"/>
     <disable_collisions link1="imu_in_torso_Link" link2="waist_roll_Link" reason="Never"/>
     <disable_collisions link1="imu_in_torso_Link" link2="waist_yaw_Link" reason="Never"/>
     <disable_collisions link1="left_ankle_pitch_Link" link2="left_ankle_roll_Link" reason="Adjacent"/>
@@ -68,7 +63,6 @@
     <disable_collisions link1="left_ankle_roll_Link" link2="left_hip_pitch_Link" reason="Never"/>
     <disable_collisions link1="left_ankle_roll_Link" link2="left_hip_roll_Link" reason="Never"/>
     <disable_collisions link1="left_ankle_roll_Link" link2="left_hip_yaw_Link" reason="Never"/>
-    <disable_collisions link1="left_elbow_Link" link2="left_hand_palm_Link" reason="Never"/>
     <disable_collisions link1="left_elbow_Link" link2="left_shoulder_pitch_Link" reason="Never"/>
     <disable_collisions link1="left_elbow_Link" link2="left_shoulder_roll_Link" reason="Never"/>
     <disable_collisions link1="left_elbow_Link" link2="left_shoulder_yaw_Link" reason="Adjacent"/>
@@ -76,7 +70,6 @@
     <disable_collisions link1="left_elbow_Link" link2="left_wrist_roll_Link" reason="Adjacent"/>
     <disable_collisions link1="left_elbow_Link" link2="left_wrist_yaw_Link" reason="Never"/>
     <disable_collisions link1="left_elbow_Link" link2="right_elbow_Link" reason="Never"/>
-    <disable_collisions link1="left_elbow_Link" link2="right_hand_palm_Link" reason="Never"/>
     <disable_collisions link1="left_elbow_Link" link2="right_shoulder_pitch_Link" reason="Never"/>
     <disable_collisions link1="left_elbow_Link" link2="right_shoulder_roll_Link" reason="Never"/>
     <disable_collisions link1="left_elbow_Link" link2="right_shoulder_yaw_Link" reason="Never"/>
@@ -84,10 +77,6 @@
     <disable_collisions link1="left_elbow_Link" link2="right_wrist_roll_Link" reason="Never"/>
     <disable_collisions link1="left_elbow_Link" link2="right_wrist_yaw_Link" reason="Never"/>
     <disable_collisions link1="left_elbow_Link" link2="waist_roll_Link" reason="Never"/>
-    <disable_collisions link1="left_hand_palm_Link" link2="left_shoulder_yaw_Link" reason="Never"/>
-    <disable_collisions link1="left_hand_palm_Link" link2="left_wrist_pitch_Link" reason="Never"/>
-    <disable_collisions link1="left_hand_palm_Link" link2="left_wrist_roll_Link" reason="Never"/>
-    <disable_collisions link1="left_hand_palm_Link" link2="left_wrist_yaw_Link" reason="Adjacent"/>
     <disable_collisions link1="left_hip_pitch_Link" link2="left_hip_roll_Link" reason="Adjacent"/>
     <disable_collisions link1="left_hip_pitch_Link" link2="left_hip_yaw_Link" reason="Never"/>
     <disable_collisions link1="left_hip_pitch_Link" link2="left_knee_Link" reason="Never"/>
@@ -104,6 +93,7 @@
     <disable_collisions link1="left_hip_pitch_Link" link2="right_shoulder_yaw_Link" reason="Never"/>
     <disable_collisions link1="left_hip_pitch_Link" link2="torso_Link" reason="Never"/>
     <disable_collisions link1="left_hip_pitch_Link" link2="torso_shell_Link" reason="Never"/>
+    <disable_collisions link1="left_hip_pitch_Link" link2="ultra_head_pitch_Link" reason="Never"/>
     <disable_collisions link1="left_hip_pitch_Link" link2="waist_roll_Link" reason="Never"/>
     <disable_collisions link1="left_hip_pitch_Link" link2="waist_yaw_Link" reason="Never"/>
     <disable_collisions link1="left_hip_roll_Link" link2="left_hip_yaw_Link" reason="Adjacent"/>
@@ -116,6 +106,8 @@
     <disable_collisions link1="left_hip_roll_Link" link2="right_hip_yaw_Link" reason="Never"/>
     <disable_collisions link1="left_hip_roll_Link" link2="right_shoulder_pitch_Link" reason="Never"/>
     <disable_collisions link1="left_hip_roll_Link" link2="right_shoulder_roll_Link" reason="Never"/>
+    <disable_collisions link1="left_hip_roll_Link" link2="right_shoulder_yaw_Link" reason="Never"/>
+    <disable_collisions link1="left_hip_roll_Link" link2="ultra_head_pitch_Link" reason="Never"/>
     <disable_collisions link1="left_hip_roll_Link" link2="waist_roll_Link" reason="Never"/>
     <disable_collisions link1="left_hip_roll_Link" link2="waist_yaw_Link" reason="Never"/>
     <disable_collisions link1="left_hip_yaw_Link" link2="left_knee_Link" reason="Adjacent"/>
@@ -123,6 +115,7 @@
     <disable_collisions link1="left_hip_yaw_Link" link2="pelvis_link" reason="Never"/>
     <disable_collisions link1="left_hip_yaw_Link" link2="right_hip_pitch_Link" reason="Never"/>
     <disable_collisions link1="left_hip_yaw_Link" link2="right_hip_roll_Link" reason="Never"/>
+    <disable_collisions link1="left_hip_yaw_Link" link2="ultra_head_pitch_Link" reason="Never"/>
     <disable_collisions link1="left_hip_yaw_Link" link2="waist_roll_Link" reason="Never"/>
     <disable_collisions link1="left_hip_yaw_Link" link2="waist_yaw_Link" reason="Never"/>
     <disable_collisions link1="left_knee_Link" link2="left_knee_shell_Link" reason="Adjacent"/>
@@ -143,6 +136,7 @@
     <disable_collisions link1="left_shoulder_pitch_Link" link2="right_wrist_yaw_Link" reason="Never"/>
     <disable_collisions link1="left_shoulder_pitch_Link" link2="torso_Link" reason="Adjacent"/>
     <disable_collisions link1="left_shoulder_pitch_Link" link2="torso_shell_Link" reason="Never"/>
+    <disable_collisions link1="left_shoulder_pitch_Link" link2="ultra_head_pitch_Link" reason="Never"/>
     <disable_collisions link1="left_shoulder_pitch_Link" link2="waist_roll_Link" reason="Never"/>
     <disable_collisions link1="left_shoulder_pitch_Link" link2="waist_yaw_Link" reason="Never"/>
     <disable_collisions link1="left_shoulder_roll_Link" link2="left_shoulder_yaw_Link" reason="Adjacent"/>
@@ -160,6 +154,7 @@
     <disable_collisions link1="left_shoulder_roll_Link" link2="right_wrist_yaw_Link" reason="Never"/>
     <disable_collisions link1="left_shoulder_roll_Link" link2="torso_Link" reason="Never"/>
     <disable_collisions link1="left_shoulder_roll_Link" link2="torso_shell_Link" reason="Never"/>
+    <disable_collisions link1="left_shoulder_roll_Link" link2="ultra_head_pitch_Link" reason="Never"/>
     <disable_collisions link1="left_shoulder_roll_Link" link2="waist_roll_Link" reason="Never"/>
     <disable_collisions link1="left_shoulder_roll_Link" link2="waist_yaw_Link" reason="Never"/>
     <disable_collisions link1="left_shoulder_yaw_Link" link2="left_wrist_pitch_Link" reason="Never"/>
@@ -177,6 +172,7 @@
     <disable_collisions link1="left_shoulder_yaw_Link" link2="right_wrist_yaw_Link" reason="Never"/>
     <disable_collisions link1="left_shoulder_yaw_Link" link2="torso_Link" reason="Never"/>
     <disable_collisions link1="left_shoulder_yaw_Link" link2="torso_shell_Link" reason="Never"/>
+    <disable_collisions link1="left_shoulder_yaw_Link" link2="ultra_head_pitch_Link" reason="Never"/>
     <disable_collisions link1="left_shoulder_yaw_Link" link2="waist_roll_Link" reason="Never"/>
     <disable_collisions link1="left_shoulder_yaw_Link" link2="waist_yaw_Link" reason="Never"/>
     <disable_collisions link1="left_wrist_pitch_Link" link2="left_wrist_roll_Link" reason="Adjacent"/>
@@ -208,6 +204,7 @@
     <disable_collisions link1="pelvis_link" link2="right_shoulder_roll_Link" reason="Never"/>
     <disable_collisions link1="pelvis_link" link2="right_shoulder_yaw_Link" reason="Never"/>
     <disable_collisions link1="pelvis_link" link2="torso_Link" reason="Default"/>
+    <disable_collisions link1="pelvis_link" link2="ultra_head_pitch_Link" reason="Never"/>
     <disable_collisions link1="pelvis_link" link2="waist_roll_Link" reason="Never"/>
     <disable_collisions link1="pelvis_link" link2="waist_yaw_Link" reason="Adjacent"/>
     <disable_collisions link1="right_ankle_pitch_Link" link2="right_ankle_roll_Link" reason="Adjacent"/>
@@ -219,7 +216,6 @@
     <disable_collisions link1="right_ankle_roll_Link" link2="right_hip_pitch_Link" reason="Never"/>
     <disable_collisions link1="right_ankle_roll_Link" link2="right_hip_roll_Link" reason="Never"/>
     <disable_collisions link1="right_ankle_roll_Link" link2="right_hip_yaw_Link" reason="Never"/>
-    <disable_collisions link1="right_elbow_Link" link2="right_hand_palm_Link" reason="Never"/>
     <disable_collisions link1="right_elbow_Link" link2="right_shoulder_pitch_Link" reason="Never"/>
     <disable_collisions link1="right_elbow_Link" link2="right_shoulder_roll_Link" reason="Never"/>
     <disable_collisions link1="right_elbow_Link" link2="right_shoulder_yaw_Link" reason="Adjacent"/>
@@ -227,10 +223,6 @@
     <disable_collisions link1="right_elbow_Link" link2="right_wrist_roll_Link" reason="Adjacent"/>
     <disable_collisions link1="right_elbow_Link" link2="right_wrist_yaw_Link" reason="Never"/>
     <disable_collisions link1="right_elbow_Link" link2="waist_roll_Link" reason="Never"/>
-    <disable_collisions link1="right_hand_palm_Link" link2="right_shoulder_yaw_Link" reason="Never"/>
-    <disable_collisions link1="right_hand_palm_Link" link2="right_wrist_pitch_Link" reason="Never"/>
-    <disable_collisions link1="right_hand_palm_Link" link2="right_wrist_roll_Link" reason="Never"/>
-    <disable_collisions link1="right_hand_palm_Link" link2="right_wrist_yaw_Link" reason="Adjacent"/>
     <disable_collisions link1="right_hip_pitch_Link" link2="right_hip_roll_Link" reason="Adjacent"/>
     <disable_collisions link1="right_hip_pitch_Link" link2="right_hip_yaw_Link" reason="Never"/>
     <disable_collisions link1="right_hip_pitch_Link" link2="right_knee_Link" reason="Never"/>
@@ -238,7 +230,9 @@
     <disable_collisions link1="right_hip_pitch_Link" link2="right_shoulder_pitch_Link" reason="Never"/>
     <disable_collisions link1="right_hip_pitch_Link" link2="right_shoulder_roll_Link" reason="Never"/>
     <disable_collisions link1="right_hip_pitch_Link" link2="right_shoulder_yaw_Link" reason="Never"/>
+    <disable_collisions link1="right_hip_pitch_Link" link2="torso_Link" reason="Never"/>
     <disable_collisions link1="right_hip_pitch_Link" link2="torso_shell_Link" reason="Never"/>
+    <disable_collisions link1="right_hip_pitch_Link" link2="ultra_head_pitch_Link" reason="Never"/>
     <disable_collisions link1="right_hip_pitch_Link" link2="waist_roll_Link" reason="Never"/>
     <disable_collisions link1="right_hip_pitch_Link" link2="waist_yaw_Link" reason="Never"/>
     <disable_collisions link1="right_hip_roll_Link" link2="right_hip_yaw_Link" reason="Adjacent"/>
@@ -246,10 +240,12 @@
     <disable_collisions link1="right_hip_roll_Link" link2="right_knee_shell_Link" reason="Never"/>
     <disable_collisions link1="right_hip_roll_Link" link2="right_shoulder_pitch_Link" reason="Never"/>
     <disable_collisions link1="right_hip_roll_Link" link2="right_shoulder_roll_Link" reason="Never"/>
+    <disable_collisions link1="right_hip_roll_Link" link2="ultra_head_pitch_Link" reason="Never"/>
     <disable_collisions link1="right_hip_roll_Link" link2="waist_roll_Link" reason="Never"/>
     <disable_collisions link1="right_hip_roll_Link" link2="waist_yaw_Link" reason="Never"/>
     <disable_collisions link1="right_hip_yaw_Link" link2="right_knee_Link" reason="Adjacent"/>
     <disable_collisions link1="right_hip_yaw_Link" link2="right_knee_shell_Link" reason="Never"/>
+    <disable_collisions link1="right_hip_yaw_Link" link2="ultra_head_pitch_Link" reason="Never"/>
     <disable_collisions link1="right_hip_yaw_Link" link2="waist_roll_Link" reason="Never"/>
     <disable_collisions link1="right_hip_yaw_Link" link2="waist_yaw_Link" reason="Never"/>
     <disable_collisions link1="right_knee_Link" link2="right_knee_shell_Link" reason="Adjacent"/>
@@ -257,8 +253,10 @@
     <disable_collisions link1="right_shoulder_pitch_Link" link2="right_shoulder_yaw_Link" reason="Never"/>
     <disable_collisions link1="right_shoulder_pitch_Link" link2="right_wrist_pitch_Link" reason="Never"/>
     <disable_collisions link1="right_shoulder_pitch_Link" link2="right_wrist_roll_Link" reason="Never"/>
+    <disable_collisions link1="right_shoulder_pitch_Link" link2="right_wrist_yaw_Link" reason="Never"/>
     <disable_collisions link1="right_shoulder_pitch_Link" link2="torso_Link" reason="Adjacent"/>
     <disable_collisions link1="right_shoulder_pitch_Link" link2="torso_shell_Link" reason="Never"/>
+    <disable_collisions link1="right_shoulder_pitch_Link" link2="ultra_head_pitch_Link" reason="Never"/>
     <disable_collisions link1="right_shoulder_pitch_Link" link2="waist_roll_Link" reason="Never"/>
     <disable_collisions link1="right_shoulder_pitch_Link" link2="waist_yaw_Link" reason="Never"/>
     <disable_collisions link1="right_shoulder_roll_Link" link2="right_shoulder_yaw_Link" reason="Adjacent"/>
@@ -266,6 +264,7 @@
     <disable_collisions link1="right_shoulder_roll_Link" link2="right_wrist_roll_Link" reason="Never"/>
     <disable_collisions link1="right_shoulder_roll_Link" link2="torso_Link" reason="Never"/>
     <disable_collisions link1="right_shoulder_roll_Link" link2="torso_shell_Link" reason="Never"/>
+    <disable_collisions link1="right_shoulder_roll_Link" link2="ultra_head_pitch_Link" reason="Never"/>
     <disable_collisions link1="right_shoulder_roll_Link" link2="waist_roll_Link" reason="Never"/>
     <disable_collisions link1="right_shoulder_roll_Link" link2="waist_yaw_Link" reason="Never"/>
     <disable_collisions link1="right_shoulder_yaw_Link" link2="right_wrist_pitch_Link" reason="Never"/>
@@ -273,14 +272,19 @@
     <disable_collisions link1="right_shoulder_yaw_Link" link2="right_wrist_yaw_Link" reason="Never"/>
     <disable_collisions link1="right_shoulder_yaw_Link" link2="torso_Link" reason="Never"/>
     <disable_collisions link1="right_shoulder_yaw_Link" link2="torso_shell_Link" reason="Never"/>
+    <disable_collisions link1="right_shoulder_yaw_Link" link2="ultra_head_pitch_Link" reason="Never"/>
     <disable_collisions link1="right_shoulder_yaw_Link" link2="waist_roll_Link" reason="Never"/>
     <disable_collisions link1="right_shoulder_yaw_Link" link2="waist_yaw_Link" reason="Never"/>
     <disable_collisions link1="right_wrist_pitch_Link" link2="right_wrist_roll_Link" reason="Adjacent"/>
     <disable_collisions link1="right_wrist_pitch_Link" link2="right_wrist_yaw_Link" reason="Adjacent"/>
     <disable_collisions link1="torso_Link" link2="torso_shell_Link" reason="Adjacent"/>
+    <disable_collisions link1="torso_Link" link2="ultra_head_pitch_Link" reason="Never"/>
     <disable_collisions link1="torso_Link" link2="waist_roll_Link" reason="Adjacent"/>
+    <disable_collisions link1="torso_shell_Link" link2="ultra_head_pitch_Link" reason="Never"/>
     <disable_collisions link1="torso_shell_Link" link2="waist_roll_Link" reason="Never"/>
     <disable_collisions link1="torso_shell_Link" link2="waist_yaw_Link" reason="Never"/>
+    <disable_collisions link1="ultra_head_pitch_Link" link2="waist_roll_Link" reason="Never"/>
+    <disable_collisions link1="ultra_head_pitch_Link" link2="waist_yaw_Link" reason="Never"/>
     <disable_collisions link1="waist_roll_Link" link2="waist_yaw_Link" reason="Adjacent"/>
 
     <!-- Added by XRR-->
