@@ -1,0 +1,323 @@
+README.md
+  h_b2c88083e60a3a 5,7-9,11,13-23,25,27,29-38,40,42,44-115
+README_EN.md
+  h_b2c88083e60a3a 5,7,9-11,13,15,17-27,29,31-119
+a3_p1d0/mjcf/a3_p1d0.xml
+  h_b2c88083e60a3a 1-500
+a3_p1d0/rviz/display.rviz
+  h_b2c88083e60a3a 1-495
+a3_p1d0/urdf/model.urdf
+  h_b2c88083e60a3a 1-1152
+a3_t2d0/mjcf/a3_t2d0.xml
+  h_b2c88083e60a3a 1-512
+a3_t2d0/mjcf/a3_t2d0_loop.xml
+  h_b2c88083e60a3a 1-625
+a3_t2d0/rviz/display.rviz
+  h_b2c88083e60a3a 1-507
+a3_t2d0/urdf/model.urdf
+  h_b2c88083e60a3a 1-1284
+a3_t2d0/urdf/model_ta.urdf
+  h_b2c88083e60a3a 1-1401
+a3_t2d0/urdf/model_ta_head.urdf
+  h_b2c88083e60a3a 1-1404
+a3_t2d5/mjcf/a3_t2d5.xml
+  h_b2c88083e60a3a 80-84
+a3_t3d0/mjcf/a3_t3d0.xml
+  h_b2c88083e60a3a 66-70
+a3_t3d0/urdf/model.urdf
+  h_b2c88083e60a3a 916,1117,1152
+a3_ultra_p1d0/mjcf/a3_ultra_t3d0.xml
+  h_b2c88083e60a3a 1-881
+a3_ultra_p1d0/urdf/model.urdf
+  h_b2c88083e60a3a 1-2505
+a3_ultra_p1d0/urdf/model_planning.srdf
+  h_b2c88083e60a3a 1-298
+a3_ultra_p1d0/urdf/model_planning.urdf
+  h_b2c88083e60a3a 1-2724
+a3_ultra_t2d0/mjcf/a3_ultra_t2d0.xml
+  h_b2c88083e60a3a 1-537
+a3_ultra_t2d0/mjcf/a3_ultra_t2d0_plus.xml
+  h_b2c88083e60a3a 1-530
+a3_ultra_t2d0/rviz/display.rviz
+  h_b2c88083e60a3a 1-531
+a3_ultra_t2d0/urdf/model.urdf
+  h_b2c88083e60a3a 1-1340
+a3_ultra_t2d0/urdf/model_planning.srdf
+  h_b2c88083e60a3a 1-298
+a3_ultra_t2d0/urdf/model_planning.urdf
+  h_b2c88083e60a3a 1-1698
+a3_ultra_t2d0/urdf/model_plus.urdf
+  h_b2c88083e60a3a 1-1340
+a3_ultra_t2d0/urdf/model_ta.urdf
+  h_b2c88083e60a3a 1-1401
+a3_ultra_t2d0/urdf/model_ta_head.urdf
+  h_b2c88083e60a3a 1-1404
+a3_ultra_t2d5/mjcf/a3_ultra_t2d5.xml
+  h_b2c88083e60a3a 88-92
+a3_ultra_t2d5/urdf/model_planning.srdf
+  h_b2c88083e60a3a 91,120,243,263
+a3_ultra_t2d5/urdf/model_planning.urdf
+  h_b2c88083e60a3a 774,776,778-785,1072-1079,1081,1083,1396,1645
+a3_ultra_t3d0/mjcf/a3_ultra_t3d0.xml
+  h_b2c88083e60a3a 84-88
+a3_ultra_t3d0/mjcf/a3_ultra_t3d0_with_h3u_hand.xml
+  h_b2c88083e60a3a 1-1020
+a3_ultra_t3d0/urdf/model.urdf
+  h_b2c88083e60a3a 2269,2470
+a3_ultra_t3d0/urdf/model_planning.srdf
+  h_b2c88083e60a3a 8-19,36,54,96,109-110,118,139,157,175,207,233,235,243,248,256,259,267,275,281,283,286-287
+a3_ultra_t3d0/urdf/model_with_h3u_hand.urdf
+  h_b2c88083e60a3a 1-2644
+---
+{
+  "schema_version": "authorship/3.1.0",
+  "tlab_version": "1.0.0",
+  "base_commit_sha": "4a7d69bd5d09a1d4f92e3954dcd60bfbb98d2a77",
+  "prompts": {},
+  "humans": {
+    "h_b2c88083e60a3a": {
+      "author": "637823209 <yanxiaolong@agibot.com>"
+    }
+  },
+  "changes": [
+    {
+      "new_path": "a3_p1d0/mjcf/a3_p1d0.xml",
+      "additions": {
+        "human": 500
+      }
+    },
+    {
+      "new_path": "a3_p1d0/rviz/display.rviz",
+      "additions": {
+        "human": 495
+      }
+    },
+    {
+      "new_path": "a3_p1d0/urdf/model.urdf",
+      "additions": {
+        "human": 1152
+      }
+    },
+    {
+      "new_path": "a3_t2d0/mjcf/a3_t2d0.xml",
+      "additions": {
+        "human": 512
+      }
+    },
+    {
+      "new_path": "a3_t2d0/mjcf/a3_t2d0_loop.xml",
+      "additions": {
+        "human": 625
+      }
+    },
+    {
+      "new_path": "a3_t2d0/rviz/display.rviz",
+      "additions": {
+        "human": 507
+      }
+    },
+    {
+      "new_path": "a3_t2d0/urdf/model.urdf",
+      "additions": {
+        "human": 1284
+      }
+    },
+    {
+      "new_path": "a3_t2d0/urdf/model_ta.urdf",
+      "additions": {
+        "human": 1401
+      }
+    },
+    {
+      "new_path": "a3_t2d0/urdf/model_ta_head.urdf",
+      "additions": {
+        "human": 1404
+      }
+    },
+    {
+      "new_path": "a3_ultra_p1d0/mjcf/a3_ultra_t3d0.xml",
+      "additions": {
+        "human": 881
+      }
+    },
+    {
+      "new_path": "a3_ultra_p1d0/urdf/model.urdf",
+      "additions": {
+        "human": 2505
+      }
+    },
+    {
+      "new_path": "a3_ultra_p1d0/urdf/model_planning.srdf",
+      "additions": {
+        "human": 298
+      }
+    },
+    {
+      "new_path": "a3_ultra_p1d0/urdf/model_planning.urdf",
+      "additions": {
+        "human": 2724
+      }
+    },
+    {
+      "new_path": "a3_ultra_t2d0/mjcf/a3_ultra_t2d0.xml",
+      "additions": {
+        "human": 537
+      }
+    },
+    {
+      "new_path": "a3_ultra_t2d0/mjcf/a3_ultra_t2d0_plus.xml",
+      "additions": {
+        "human": 530
+      }
+    },
+    {
+      "new_path": "a3_ultra_t2d0/rviz/display.rviz",
+      "additions": {
+        "human": 531
+      }
+    },
+    {
+      "new_path": "a3_ultra_t2d0/urdf/model.urdf",
+      "additions": {
+        "human": 1340
+      }
+    },
+    {
+      "new_path": "a3_ultra_t2d0/urdf/model_planning.srdf",
+      "additions": {
+        "human": 298
+      }
+    },
+    {
+      "new_path": "a3_ultra_t2d0/urdf/model_planning.urdf",
+      "additions": {
+        "human": 1698
+      }
+    },
+    {
+      "new_path": "a3_ultra_t2d0/urdf/model_plus.urdf",
+      "additions": {
+        "human": 1340
+      }
+    },
+    {
+      "new_path": "a3_ultra_t2d0/urdf/model_ta.urdf",
+      "additions": {
+        "human": 1401
+      }
+    },
+    {
+      "new_path": "a3_ultra_t2d0/urdf/model_ta_head.urdf",
+      "additions": {
+        "human": 1404
+      }
+    },
+    {
+      "new_path": "a3_ultra_t3d0/mjcf/a3_ultra_t3d0_with_h3u_hand.xml",
+      "additions": {
+        "human": 1020
+      }
+    },
+    {
+      "new_path": "a3_ultra_t3d0/urdf/model_with_h3u_hand.urdf",
+      "additions": {
+        "human": 2644
+      }
+    },
+    {
+      "old_path": "README.md",
+      "new_path": "README.md",
+      "additions": {
+        "human": 102
+      },
+      "deletions": {
+        "human": 19
+      }
+    },
+    {
+      "old_path": "README_EN.md",
+      "new_path": "README_EN.md",
+      "additions": {
+        "human": 108
+      },
+      "deletions": {
+        "human": 19
+      }
+    },
+    {
+      "old_path": "a3_t2d5/mjcf/a3_t2d5.xml",
+      "new_path": "a3_t2d5/mjcf/a3_t2d5.xml",
+      "additions": {
+        "human": 5
+      }
+    },
+    {
+      "old_path": "a3_t3d0/mjcf/a3_t3d0.xml",
+      "new_path": "a3_t3d0/mjcf/a3_t3d0.xml",
+      "additions": {
+        "human": 5
+      }
+    },
+    {
+      "old_path": "a3_t3d0/urdf/model.urdf",
+      "new_path": "a3_t3d0/urdf/model.urdf",
+      "additions": {
+        "human": 3
+      },
+      "deletions": {
+        "human": 3
+      }
+    },
+    {
+      "old_path": "a3_ultra_t2d5/mjcf/a3_ultra_t2d5.xml",
+      "new_path": "a3_ultra_t2d5/mjcf/a3_ultra_t2d5.xml",
+      "additions": {
+        "human": 5
+      }
+    },
+    {
+      "old_path": "a3_ultra_t2d5/urdf/model_planning.srdf",
+      "new_path": "a3_ultra_t2d5/urdf/model_planning.srdf",
+      "additions": {
+        "human": 4
+      }
+    },
+    {
+      "old_path": "a3_ultra_t2d5/urdf/model_planning.urdf",
+      "new_path": "a3_ultra_t2d5/urdf/model_planning.urdf",
+      "additions": {
+        "human": 22
+      },
+      "deletions": {
+        "human": 6
+      }
+    },
+    {
+      "old_path": "a3_ultra_t3d0/mjcf/a3_ultra_t3d0.xml",
+      "new_path": "a3_ultra_t3d0/mjcf/a3_ultra_t3d0.xml",
+      "additions": {
+        "human": 5
+      }
+    },
+    {
+      "old_path": "a3_ultra_t3d0/urdf/model.urdf",
+      "new_path": "a3_ultra_t3d0/urdf/model.urdf",
+      "additions": {
+        "human": 2
+      },
+      "deletions": {
+        "human": 2
+      }
+    },
+    {
+      "old_path": "a3_ultra_t3d0/urdf/model_planning.srdf",
+      "new_path": "a3_ultra_t3d0/urdf/model_planning.srdf",
+      "additions": {
+        "human": 34
+      },
+      "deletions": {
+        "human": 30
+      }
+    }
+  ]
+}
